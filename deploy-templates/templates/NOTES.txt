@@ -1,0 +1,1 @@
+1. Application javascript-pnpm-antora-app has been successfully deployed!!
